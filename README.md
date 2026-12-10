@@ -57,7 +57,7 @@
 - **Real-Time Sunflower Detection System** — Real-time sunflower detection using semi-supervised and self-supervised deep learning, deployed as an interactive web application for precision agriculture.
   → [GitHub](https://github.com/sanjana514/Real_Time_Sunflower_Detection_Dashboard)
 
-- **Weed Instance Segmentation using Deep Learning** — Comparative study of YOLOv8, YOLOv11, and YOLOv12 for weed instance segmentation, exploring supervised learning and semi-supervised approaches including Mean Teacher, FixMatch, and MixMatch.
+- **Weed Instance Segmentation** — Comparative study of YOLOv8, YOLOv11, and YOLOv12 for weed instance segmentation, exploring supervised learning and semi-supervised approaches including Mean Teacher, FixMatch, and MixMatch.
   → [GitHub](https://github.com/sanjana514/Weed_Instance_Segmentation)
 
 - **Plant Disease Classification using Deep Learning & Explainable AI** — 21 class plant disease classifier (12,786 images, 6 vegetable types) comparing a custom CNN against transfer learning (DenseNet201 — 98.98% accuracy), with model interpretability via Grad-CAM, Grad-CAM++, Eigen-CAM & LIME.
