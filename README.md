@@ -60,7 +60,7 @@
 - **Plant Disease Classification using Deep Learning & Explainable AI** — 21 class plant disease classifier (12,786 images, 6 vegetable types) comparing a custom CNN against transfer learning (DenseNet201 — 98.98% accuracy), with model interpretability via Grad-CAM, Grad-CAM++, Eigen-CAM & LIME.
   → [GitHub](https://github.com/sanjana514/plant-disease-classification-xai)
 
-- **Retail Store Inventory Forecasting** — Data science and machine learning-based retail sales forecasting using exploratory data analysis, statistical hypothesis testing, and five regression models to predict product demand and support data-driven inventory planning.
+- **Retail Store Inventory Forecasting** — Data science and machine learning-based analysis of 73,100 retail records, combining exploratory data analysis, statistical hypothesis testing, and five regression models to predict product sales and uncover retail demand patterns.
   → [GitHub](https://github.com/sanjana514/Retail_Store_Inventory_Forecasting)
 
 ####  Big Data Analytics
